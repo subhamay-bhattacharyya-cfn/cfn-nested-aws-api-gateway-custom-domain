@@ -67,7 +67,7 @@ Defined in `cloudformation/template.yaml`:
 | `ApiGatewayDeployment` | `IsCiBuild` | Depends on `ApiGatewayMethod` |
 | `ApiGatewayStage` | `IsCiBuild` | Stage named `StageName` |
 | `ApiGatewayDomainName` | Always | Regional custom domain, `TLS_1_2` |
-| `ApiGatewayBasePathMapping` | `HasBasePathMapping` | Maps the domain root to the stage of the CI REST API or `RestApiId` |
+| `ApiGatewayBasePathMapping` | `HasBasePathMapping` | CI build: maps the domain root to the CI REST API stage. Non-CI: maps `/<StageName>` to the stage of `RestApiId` |
 | `ApiDnsRecord` | Always | A alias record from the subdomain to the regional domain |
 
 ## Outputs

@@ -239,6 +239,7 @@ Resources:
       DomainName: !Ref ApiGatewayDomainName
       RestApiId: !If [IsCiBuild, !Ref ApiGatewayRestApi, !Ref RestApiId]
       Stage: !If [IsCiBuild, !Ref ApiGatewayStage, !Ref StageName]
+      BasePath: !If [IsCiBuild, !Ref AWS::NoValue, !Ref StageName]
 
   ApiDnsRecord:
     Type: AWS::Route53::RecordSet
