@@ -1,7 +1,9 @@
 {
-  "Environment": "devl",
-  "KmsKey": "SB-KMS",
-  "ProjectName": "cfn-nstd",
-  "BucketBaseName": "s3-nested-stack",
-  "CiSuffix": ""
+  "DomainName": "aws-projects.site",
+  "SubDomainName": "api",
+  "HostedZoneId": "Z04971833SSSXE4CFQ3M",
+  "StageName": "v1",
+  "ResourcePathPart": "health",
+  "CiSuffix": "",
+  "RestApiId": "f3oy5tkyw4"
 }
